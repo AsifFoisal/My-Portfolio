@@ -604,7 +604,7 @@ export default function Portfolio({
           <div className="nav-right">
             {/* Résumé: Google Drive link */}
             <a
-              href="https://drive.google.com/file/d/1jounpuzvTtCS7ODlS2sVlO8vWIPWW-4s/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+              href="https://drive.google.com/file/d/1IMJGI1JOcMtRFRGQcCvTK8Er9SjRepfy/view?usp=sharing" target="_blank" rel="noopener noreferrer"
               className="btn btn-primary nav-resume resume-btn magnetic"
               data-ready="true"
               style={px({ padding: "11px 18px", fontSize: "12px" })}
@@ -665,7 +665,7 @@ export default function Portfolio({
                 I design and build <b>fast, scalable web applications</b> — from pixel-perfect interfaces to rock-solid APIs. Crafting products with the <b>MERN stack</b> from Khulna, Bangladesh.
               </p>
               <div className="hero-cta rv" style={sd(".6s")}>
-                <a href="https://drive.google.com/uc?export=download&id=1jounpuzvTtCS7ODlS2sVlO8vWIPWW-4s" target="_blank" rel="noopener noreferrer" className="btn btn-primary resume-btn magnetic" data-ready="true">
+                <a href="https://drive.google.com/uc?export=download&id=1IMJGI1JOcMtRFRGQcCvTK8Er9SjRepfy" target="_blank" rel="noopener noreferrer" className="btn btn-primary resume-btn magnetic" data-ready="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" /></svg>
                   Download Résumé
                 </a>
@@ -1074,7 +1074,7 @@ export default function Portfolio({
             </div>
             <div className="foot-col">
               <h5>Work</h5>
-              <a href="#projects">Projects</a><a href="https://drive.google.com/file/d/1jounpuzvTtCS7ODlS2sVlO8vWIPWW-4s/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="resume-btn" data-ready="true">Résumé</a><a href="#contact">Contact</a>
+              <a href="#projects">Projects</a><a href="https://drive.google.com/file/d/1IMJGI1JOcMtRFRGQcCvTK8Er9SjRepfy/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="resume-btn" data-ready="true">Résumé</a><a href="#contact">Contact</a>
             </div>
             <div className="foot-col">
               <h5>Social</h5>
